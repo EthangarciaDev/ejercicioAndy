@@ -1,0 +1,11 @@
+C:\Users\Develop2024_i5\Documents\JosSQL\Colaaaas\Colaaaas\bin\Debug\Colaaaas.exe.config
+C:\Users\Develop2024_i5\Documents\JosSQL\Colaaaas\Colaaaas\bin\Debug\Colaaaas.exe
+C:\Users\Develop2024_i5\Documents\JosSQL\Colaaaas\Colaaaas\bin\Debug\Colaaaas.pdb
+C:\Users\Develop2024_i5\Documents\JosSQL\Colaaaas\Colaaaas\obj\Debug\Colaaaas.csproj.AssemblyReference.cache
+C:\Users\Develop2024_i5\Documents\JosSQL\Colaaaas\Colaaaas\obj\Debug\Colaaaas.Form1.resources
+C:\Users\Develop2024_i5\Documents\JosSQL\Colaaaas\Colaaaas\obj\Debug\Colaaaas.Properties.Resources.resources
+C:\Users\Develop2024_i5\Documents\JosSQL\Colaaaas\Colaaaas\obj\Debug\Colaaaas.csproj.GenerateResource.cache
+C:\Users\Develop2024_i5\Documents\JosSQL\Colaaaas\Colaaaas\obj\Debug\Colaaaas.csproj.CoreCompileInputs.cache
+C:\Users\Develop2024_i5\Documents\JosSQL\Colaaaas\Colaaaas\obj\Debug\Colaaaas.exe
+C:\Users\Develop2024_i5\Documents\JosSQL\Colaaaas\Colaaaas\obj\Debug\Colaaaas.pdb
+C:\Users\Develop2024_i5\Documents\JosSQL\Colaaaas\Colaaaas\obj\Debug\Colaaaas.exe.config
